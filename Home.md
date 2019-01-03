@@ -13,7 +13,6 @@ ng)
 Samples && Project plans
 =================================
 
-* [Intranet log](https://github.com/lulab/intranet/wiki/Intranet_Siqi-shared.log)
 * [样本收集总表](https://drive.google.com/open?id=18KoeQ0_9m3FuispCjZLbb90nU93yL02BprmTfOudGeU)
 * [Project Design & Schedule](https://docs.google.com/spreadsheets/d/14WwelEtRCJS2oCblu4ut51wCYXQiy1lRK3U-XvzJBmk/edit#gid=0)
 
