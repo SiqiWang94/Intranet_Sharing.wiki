@@ -5,7 +5,7 @@ Wet lab
 * [Wet lab safety operation guidelines](https://github.com/SiqiWang94/Intranet_Sharing/wiki/Wet-lab-safety-operation-guidelines)
 * [Wet lab Roster](https://github.com/SiqiWang94/Intranet_Sharing/wiki/Wet-lab-Roster)
 * [Plasma samples QC](https://github.com/SiqiWang94/Intranet_Sharing/wiki/Plasma-Samples-QC)
-* [Sample QC table](https://docs.google.com/spreadsheets/d/1FhP4AX0tBWbuqElEEEOOwwrSTE_IULDKDakEX6cKqPg/edit?usp=shari
+* [Sample QC table](https://docs.google.com/spreadsheets/d/1FhP4AX0tBWbuqElEEEOOwwrSTE_IULDKDakEX6cKqPg/edit?usp=sharing)
 * [Plasma collection standard procedure](https://github.com/SiqiWang94/Intranet_Sharing/wiki/Plasma-collection-standard-procedure)
 * [Guide and Protocols for cell free RNA Process](https://github.com/SiqiWang94/Intranet_Sharing/wiki/Guide-and-Protocols-for-cell-free-RNA-Process)
 ng)
