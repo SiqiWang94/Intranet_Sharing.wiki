@@ -18,3 +18,8 @@ Samples && Project plans
 
 Data
 =================================
+  DBA (exRNA) Data
+* [Published exRNA-seq](https://drive.google.com/open?id=1cZP3MyUcxMY74wz-oDl6P8YIf7BgFLHBAe87e8Wq_7M)
+* [HCC RNA biomarkers ](https://drive.google.com/open?id=1SdrbVMuC2_zbj3QlaUo6djaA9ANWHG1b)
+* [HCC tissue RNA-seq data](https://drive.google.com/open?id=1ofIU0nRi0PKMHmXLmML3iWtWRizAEASCfKsCd5j7yho)
+* [CRC tissue/cell-lines RNA-seq data](https://drive.google.com/open?id=11LbXHjFKBaWywEiAbOoQXCbugjRBS1YzS4vCw_pZxeE)
