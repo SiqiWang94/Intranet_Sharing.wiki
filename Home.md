@@ -8,7 +8,6 @@ Wet lab
 * [Sample QC table](https://docs.google.com/spreadsheets/d/1FhP4AX0tBWbuqElEEEOOwwrSTE_IULDKDakEX6cKqPg/edit?usp=sharing)
 * [Plasma collection standard procedure](https://github.com/SiqiWang94/Intranet_Sharing/wiki/Plasma-collection-standard-procedure)
 * [Guide and Protocols for cell free RNA Process](https://github.com/SiqiWang94/Intranet_Sharing/wiki/Guide-and-Protocols-for-cell-free-RNA-Process)
-ng)
 
 Samples && Project plans
 =================================
